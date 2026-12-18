@@ -3,210 +3,438 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karina Chen, PA-C | Clinical Safety and Pharmacovigilance</title>
-<meta name="description" content="Physician Assistant moving into drug safety and pharmacovigilance. Site-level AE/SAE review, MedDRA and WHODrug coding, and clinical depth in cardiology and spinal cord injury.">
+<title>Karina Chen, PA-C | Drug Safety and Pharmacovigilance</title>
+<meta name="description" content="Physician Assistant moving into pharmacovigilance. Site-level AE/SAE review, MedDRA and WHODrug coding, and clinical depth in cardiology, anticoagulation and spinal cord injury.">
 <link rel="canonical" href="https://karinacoder.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://karinacoder.github.io/">
-<meta property="og:title" content="Karina Chen, PA-C | Clinical Safety and Pharmacovigilance">
-<meta property="og:description" content="Physician Assistant moving into drug safety. AE/SAE review, MedDRA and WHODrug coding, cardiology and SCI clinical depth.">
+<meta property="og:title" content="Karina Chen, PA-C | Drug Safety and Pharmacovigilance">
+<meta property="og:description" content="Physician Assistant moving into pharmacovigilance. AE/SAE review, MedDRA and WHODrug coding, cardiology and SCI clinical depth.">
 <meta name="author" content="Karina Chen">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E6B62'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='bold' fill='%23fff' text-anchor='middle'%3EKC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23142038'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='bold' fill='%23fff' text-anchor='middle'%3EKC%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F6F4EF;
-  --card:#FFFFFF;
-  --ink:#16211F;
-  --ink-2:#34403D;
-  --dim:#56625F;
-  --rule:#DAD5CB;
-  --accent:#0E6B62;
-  --accent-soft:#E3F0EE;
-  --amber:#8A5507;
-  --amber-soft:#FBF2E2;
-  --measure:760px;
-  --f-display:'Fraunces',Georgia,serif;
-  --f-body:'Inter',system-ui,-apple-system,sans-serif;
+  --paper:#FBFBF9;
+  --ink:#121826;
+  --ink-2:#333B4A;
+  --dim:#5D6575;
+  --line:#1F2A44;
+  --hair:#D9DCE2;
+  --navy:#142038;
+  --signal:#B4471A;
+  --signal-soft:#F7E9E1;
+  --field:#F1F2F5;
+  --f-sans:'Public Sans',system-ui,sans-serif;
+  --f-mono:'IBM Plex Mono',ui-monospace,monospace;
+  --w:1040px;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
-a{color:var(--accent);text-underline-offset:3px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.wrap{max-width:var(--measure);margin:0 auto;padding:0 24px}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-sans);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration-color:var(--signal);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a:hover{color:var(--signal)}
+:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+.mono{font-family:var(--f-mono)}
 
-nav{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
-.nav-name{font-family:var(--f-display);font-weight:600;font-size:18px;color:var(--ink);text-decoration:none}
-.nav-links{display:flex;gap:20px;font-size:14.5px}
-.nav-links a{color:var(--dim);text-decoration:none}
-.nav-links a:hover{color:var(--accent)}
+/* top strip, like a controlled document header */
+.strip{background:var(--navy);color:#C9D1E0;font-family:var(--f-mono);font-size:12px;letter-spacing:.04em}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;height:34px;align-items:center}
+.strip a{color:#fff;text-decoration:none}
+.strip nav{display:flex;gap:22px}
+.strip nav a:hover{color:#F2B8A0}
 
-header{padding:72px 0 48px}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-h1{font-family:var(--f-display);font-weight:600;font-size:clamp(34px,6vw,48px);line-height:1.12;letter-spacing:-.01em;margin-bottom:18px}
-.lede{font-size:19px;color:var(--ink-2);max-width:640px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.chip{font-size:13.5px;font-weight:500;background:var(--accent-soft);color:var(--accent);padding:5px 12px;border-radius:999px}
+/* record header */
+.record{padding:56px 0 40px}
+.doc-id{font-family:var(--f-mono);font-size:12.5px;color:var(--dim);letter-spacing:.05em;margin-bottom:18px;display:flex;gap:14px;flex-wrap:wrap}
+.doc-id b{color:var(--signal);font-weight:600}
+h1{font-size:clamp(40px,7vw,68px);font-weight:800;letter-spacing:-.025em;line-height:1}
+.cred{font-weight:500;color:var(--dim);font-size:.45em;letter-spacing:0;vertical-align:.55em;margin-left:.2em}
+.summary{font-size:20px;line-height:1.5;color:var(--ink-2);max-width:700px;margin-top:20px}
+.summary strong{color:var(--ink);font-weight:600}
 
-section{padding:44px 0;border-top:1px solid var(--rule)}
-h2{font-family:var(--f-display);font-weight:600;font-size:27px;margin-bottom:18px}
-p+p{margin-top:14px}
+.fields{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--line)}
+.f{padding:12px 16px 14px;border-right:1px solid var(--hair)}
+.f:last-child{border-right:0}
+.f label{display:block;font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:4px}
+.f span{font-weight:600;font-size:15px}
+.f .open{color:var(--signal)}
 
-.cards{display:grid;gap:18px}
-.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:24px 26px}
-.card h3{font-family:var(--f-display);font-weight:600;font-size:21px;line-height:1.3;margin-bottom:6px}
-.status{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:12px;background:var(--amber-soft);color:var(--amber)}
-.card dl{display:grid;grid-template-columns:96px 1fr;gap:8px 14px;margin-top:12px;font-size:15.5px}
-.card dt{font-weight:600;color:var(--dim)}
-.card dd{color:var(--ink-2)}
+/* sections */
+section{padding:52px 0;border-top:1.5px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:28px;align-items:baseline}
+.sec-no{font-family:var(--f-mono);font-size:12.5px;color:var(--signal);letter-spacing:.06em}
+h2{font-size:28px;font-weight:700;letter-spacing:-.01em;line-height:1.2}
+.sec-head p{grid-column:2;color:var(--dim);font-size:15.5px;margin-top:-18px;max-width:640px}
+.body{display:grid;grid-template-columns:200px 1fr;gap:32px}
+.body > .side{font-family:var(--f-mono);font-size:12px;color:var(--dim);line-height:1.7}
+.body > .main{min-width:0}
 
-.roles{list-style:none}
-.roles li{display:grid;grid-template-columns:1fr;gap:2px;padding:14px 0;border-bottom:1px solid var(--rule)}
-.roles li:last-child{border-bottom:0}
-.role-title{font-weight:600}
-.role-org{color:var(--dim);font-size:15px}
-.role-what{color:var(--ink-2);font-size:15.5px;margin-top:4px}
+/* project */
+.project{border:1.5px solid var(--line);background:#fff}
+.project-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:22px 24px 18px;border-bottom:1px solid var(--hair)}
+.project h3{font-size:22px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.q{color:var(--ink-2);margin-top:8px;max-width:620px}
+.stamp{flex:none;font-family:var(--f-mono);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--signal);border:1.5px solid var(--signal);padding:4px 9px;transform:rotate(-2deg);margin-top:4px}
+.project-grid{display:grid;grid-template-columns:1fr 1fr}
+.panel{padding:20px 24px 22px}
+.panel + .panel{border-left:1px solid var(--hair)}
+.panel-label{font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-bottom:12px}
 
-.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px;list-style:none;font-size:15.5px}
-.skills li{padding-left:16px;position:relative}
-.skills li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+table.tbl{border-collapse:collapse;width:100%;font-size:14px}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:center}
+.tbl thead th{background:var(--field);font-weight:600;font-size:12.5px}
+.tbl tbody th{background:var(--field);text-align:left;font-weight:600;font-size:12.5px}
+.tbl td{font-family:var(--f-mono);font-size:16px;font-weight:600}
+.tbl td.a{background:var(--signal-soft);color:var(--signal)}
+.formula{margin-top:14px;font-family:var(--f-mono);font-size:13.5px;line-height:1.9;color:var(--ink-2)}
+.formula b{color:var(--ink)}
 
-.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.btn{display:inline-block;font-weight:500;font-size:15px;padding:9px 16px;border:1px solid var(--accent);border-radius:6px;text-decoration:none}
-.btn:hover{background:var(--accent);color:#fff}
+.forest svg{width:100%;height:auto;display:block}
+.forest .cap{font-size:13px;color:var(--dim);margin-top:10px;line-height:1.5}
 
-footer{padding:32px 0 48px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--dim)}
+.deliver{padding:16px 24px;border-top:1px solid var(--hair);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px}
+.deliver span{font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin-right:2px}
 
-@media (max-width:560px){
-  .nav-links{gap:14px;font-size:13.5px}
-  .card dl{grid-template-columns:1fr;gap:2px}
-  .card dt{margin-top:8px}
+.next{margin-top:18px;border:1.5px dashed var(--hair);padding:18px 24px;display:flex;justify-content:space-between;gap:20px;align-items:baseline}
+.next h4{font-size:17px;font-weight:700}
+.next p{color:var(--dim);font-size:14.5px;margin-top:4px;max-width:620px}
+.next .tag{flex:none;font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+
+/* experience as case records */
+.rec{border-top:1px solid var(--hair);padding:18px 0;display:grid;grid-template-columns:1fr 260px;gap:24px}
+.rec:first-child{border-top:0;padding-top:0}
+.rec h3{font-size:18px;font-weight:700;line-height:1.3}
+.rec .org{color:var(--dim);font-size:15px}
+.rec ul{list-style:none;margin-top:8px}
+.rec li{position:relative;padding-left:18px;color:var(--ink-2);font-size:15.5px}
+.rec li + li{margin-top:4px}
+.rec li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:1.5px;background:var(--signal)}
+.rel{background:var(--field);padding:10px 14px;font-size:13.5px;color:var(--ink-2);align-self:start}
+.rel b{display:block;font-family:var(--f-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:500;margin-bottom:3px}
+.now{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--navy);padding:2px 6px;margin-left:8px;vertical-align:3px}
+
+/* skills as a hierarchy */
+.tree{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1.5px solid var(--line);background:#fff}
+.node{padding:18px 22px 20px;border-bottom:1px solid var(--hair)}
+.node:nth-child(odd){border-right:1px solid var(--hair)}
+.node:nth-last-child(-n+2){border-bottom:0}
+.lvl{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--signal)}
+.node h3{font-size:17px;font-weight:700;margin:2px 0 10px}
+.node ul{list-style:none;border-left:1.5px solid var(--line);margin-left:3px}
+.node li{position:relative;padding:3px 0 3px 18px;font-size:15px;color:var(--ink-2)}
+.node li::before{content:"";position:absolute;left:0;top:50%;width:11px;border-top:1.5px solid var(--line)}
+.node li small{font-family:var(--f-mono);font-size:10.5px;color:var(--dim);margin-left:6px;letter-spacing:.04em}
+
+/* gaps */
+.gaps{border-collapse:collapse;width:100%}
+.gaps th{font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:500;text-align:left;padding:0 16px 10px 0;border-bottom:1.5px solid var(--line)}
+.gaps td{padding:14px 16px 14px 0;border-bottom:1px solid var(--hair);vertical-align:top;font-size:15.5px;color:var(--ink-2)}
+.gaps td:first-child{font-weight:600;color:var(--ink);width:38%}
+
+.pubs{list-style:none}
+.pubs li{padding:12px 0;border-bottom:1px solid var(--hair);display:grid;grid-template-columns:1fr auto;gap:16px}
+.pubs li:last-child{border-bottom:0}
+.pubs .role{font-family:var(--f-mono);font-size:12px;color:var(--dim)}
+
+.contact{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--line);padding:10px 18px;background:#fff}
+.btn:hover{background:var(--navy);color:#fff}
+
+footer{border-top:1.5px solid var(--line);padding:22px 0 44px;font-family:var(--f-mono);font-size:12px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media (max-width:860px){
+  .fields{grid-template-columns:1fr 1fr}
+  .f:nth-child(2){border-right:0}
+  .f:nth-child(-n+2){border-bottom:1px solid var(--hair)}
+  .sec-head,.body{grid-template-columns:1fr;gap:6px}
+  .sec-head p{grid-column:1;margin-top:6px}
+  .body > .side{display:none}
+  .project-grid{grid-template-columns:1fr}
+  .panel + .panel{border-left:0;border-top:1px solid var(--hair)}
+  .rec{grid-template-columns:1fr;gap:10px}
+  .tree{grid-template-columns:1fr}
+  .node:nth-child(odd){border-right:0}
+  .node:nth-last-child(2){border-bottom:1px solid var(--hair)}
+}
+@media (max-width:520px){
+  .wrap{padding:0 18px}
+  .strip nav{gap:14px}
+  .strip .wrap > span{display:none}
+  .summary{font-size:18px}
+  .next{flex-direction:column;gap:6px}
+  .gaps td:first-child{width:auto}
+  .pubs li{grid-template-columns:1fr;gap:2px}
 }
 </style>
 </head>
 <body>
 
-<nav>
+<div class="strip">
   <div class="wrap">
-    <a class="nav-name" href="#top">Karina Chen</a>
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
+    <span>Safety profile | Karina Chen, PA-C</span>
+    <nav>
+      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
+      <a href="#gaps">Gaps</a>
       <a href="#contact">Contact</a>
-    </div>
+    </nav>
   </div>
-</nav>
+</div>
 
-<main class="wrap" id="top">
+<main>
+<div class="wrap">
 
-<header>
-  <div class="eyebrow">Physician Assistant | Clinical Safety and Pharmacovigilance</div>
-  <h1>Clinical judgment, applied to drug safety.</h1>
-  <p class="lede">I'm a board-certified Physician Assistant moving into pharmacovigilance. At a clinical research site I reviewed adverse events, coded them in MedDRA and WHODrug, and built the dashboard the team used to track them. This site collects the public work I'm doing to build on that.</p>
-  <div class="chips">
-    <span class="chip">AE/SAE review</span>
-    <span class="chip">MedDRA</span>
-    <span class="chip">WHODrug</span>
-    <span class="chip">ICH-GCP</span>
-    <span class="chip">Power BI</span>
-    <span class="chip">Cardiology</span>
-    <span class="chip">Spinal cord injury</span>
+<header class="record">
+  <div class="doc-id"><span>Physician Assistant</span><span>|</span><b>Moving into pharmacovigilance</b></div>
+  <h1>Karina Chen<span class="cred">PA-C</span></h1>
+  <p class="summary">I bring a clinician's eye to adverse events. At a research site contracted by pharmaceutical sponsors, I provided <strong>medical and safety oversight across multiple studies</strong>: separating AEs from SAEs, coding events in <strong>MedDRA</strong> and medications in <strong>WHODrug</strong>, and building the dashboard the team used to track adverse events.</p>
+
+  <div class="fields">
+    <div class="f"><label>Target role</label><span>Drug Safety / PV Associate or Specialist</span></div>
+    <div class="f"><label>Work setting</label><span>Remote</span></div>
+    <div class="f"><label>Clinical depth</label><span>Cardiology, anticoagulation, SCI</span></div>
+    <div class="f"><label>Status</label><span class="open">Open to opportunities</span></div>
   </div>
 </header>
 
-<section id="about">
-  <h2>About</h2>
-  <p>My safety work so far has been at the site level. At Rose Research Center, a research site contracted directly by pharmaceutical sponsors, I provided medical and safety oversight across multiple studies: reviewing adverse events, separating AEs from SAEs under each protocol's criteria with the reporting timelines in mind, and coding events in MedDRA and concomitant medications in WHODrug.</p>
-  <p>Before that I worked in outpatient cardiology at Duke and as a Sub-Investigator on pulmonary vascular trials at Brigham and Women's Hospital. Today I practice inpatient rehabilitation medicine, with a caseload that includes spinal cord injury, transplant and cancer debility, orthopedic surgery and stroke. That clinical range is what I bring to causality and seriousness assessment.</p>
-  <p>I haven't yet worked in a dedicated safety database or authored aggregate reports. The projects below are how I'm closing that gap in public.</p>
-</section>
+<section id="work">
+  <div class="sec-head">
+    <div class="sec-no">01 / WORK</div>
+    <h2>Signal detection, done in public</h2>
+    <p>Public data, a stated method and a written assessment, so the reasoning can be checked, not just the result.</p>
+  </div>
 
-<section id="projects">
-  <h2>Projects</h2>
-  <div class="cards">
+  <div class="body">
+    <div class="side">Source: openFDA<br>FAERS reports<br><br>Method: PRR, ROR<br>95% CI<br><br>Tools: openFDA API,<br>Power BI</div>
+    <div class="main">
 
-    <article class="card">
-      <span class="status">In planning</span>
-      <h3>Bleeding signals for oral anticoagulants in FAERS</h3>
-      <p>Do apixaban, rivaroxaban and warfarin show different disproportionality patterns for bleeding events in the FDA Adverse Event Reporting System?</p>
-      <dl>
-        <dt>Data</dt><dd>Public FAERS reports through the openFDA drug adverse event API</dd>
-        <dt>Method</dt><dd>Proportional reporting ratio (PRR) and reporting odds ratio (ROR) with 95% confidence intervals for selected MedDRA Preferred Terms, against a stated signal threshold</dd>
-        <dt>Output</dt><dd>Code and counts on GitHub, a Power BI dashboard, and a written signal assessment with limitations</dd>
-      </dl>
-    </article>
+      <article class="project">
+        <div class="project-top">
+          <div>
+            <h3>Bleeding signals for oral anticoagulants in FAERS</h3>
+            <p class="q">Do apixaban, rivaroxaban and warfarin show different disproportionality patterns for bleeding events in the FDA Adverse Event Reporting System?</p>
+          </div>
+          <div class="stamp">Scoped</div>
+        </div>
 
-    <article class="card">
-      <span class="status">Up next</span>
-      <h3>Mock case processing sample</h3>
-      <p>A fully fictional individual case safety report (ICSR) worked end to end: narrative, MedDRA coding, seriousness and expectedness against a public label, and causality assessment. Clearly labeled as a training case.</p>
-    </article>
+        <div class="project-grid">
+          <div class="panel">
+            <div class="panel-label">Method: one 2x2 table per drug and event</div>
+            <table class="tbl" aria-label="Disproportionality 2x2 table">
+              <thead><tr><th></th><th>Event of interest</th><th>All other events</th></tr></thead>
+              <tbody>
+                <tr><th>Drug of interest</th><td class="a">a</td><td>b</td></tr>
+                <tr><th>All other drugs</th><td>c</td><td>d</td></tr>
+              </tbody>
+            </table>
+            <div class="formula">
+              <b>PRR</b> = [a / (a+b)] / [c / (c+d)]<br>
+              <b>ROR</b> = (a / b) / (c / d)<br>
+              Signal threshold stated before the data is pulled.
+            </div>
+          </div>
 
+          <div class="panel forest">
+            <div class="panel-label">Results: forest plot, GI haemorrhage (PT)</div>
+            <svg viewBox="0 0 400 190" role="img" aria-label="Forest plot frame. Results pending.">
+              <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#333B4A">
+                <text x="0" y="44">Apixaban</text>
+                <text x="0" y="84">Rivaroxaban</text>
+                <text x="0" y="124">Warfarin</text>
+              </g>
+              <!-- axis: log scale 0.5 to 8 mapped to x 110 to 390 -->
+              <line x1="110" y1="150" x2="390" y2="150" stroke="#1F2A44" stroke-width="1.5"/>
+              <g stroke="#1F2A44" stroke-width="1.5">
+                <line x1="110" y1="150" x2="110" y2="155"/><line x1="180" y1="150" x2="180" y2="155"/>
+                <line x1="250" y1="150" x2="250" y2="155"/><line x1="320" y1="150" x2="320" y2="155"/>
+                <line x1="390" y1="150" x2="390" y2="155"/>
+              </g>
+              <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#5D6575" text-anchor="middle">
+                <text x="110" y="168">0.5</text><text x="180" y="168">1</text><text x="250" y="168">2</text>
+                <text x="320" y="168">4</text><text x="390" y="168">8</text>
+                <text x="250" y="186">PRR, log scale</text>
+              </g>
+              <line x1="180" y1="20" x2="180" y2="150" stroke="#1F2A44" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="250" y1="20" x2="250" y2="150" stroke="#B4471A" stroke-width="1.5"/>
+              <text x="254" y="16" font-family="IBM Plex Mono, monospace" font-size="10" fill="#B4471A">threshold</text>
+              <g stroke="#D9DCE2" stroke-width="1">
+                <line x1="110" y1="40" x2="390" y2="40"/><line x1="110" y1="80" x2="390" y2="80"/><line x1="110" y1="120" x2="390" y2="120"/>
+              </g>
+              <g font-family="IBM Plex Mono, monospace" font-size="10" fill="#5D6575" text-anchor="end">
+                <text x="388" y="36">pending</text><text x="388" y="76">pending</text><text x="388" y="116">pending</text>
+              </g>
+            </svg>
+            <p class="cap">Points and intervals are added from real openFDA counts when the analysis runs. Nothing is plotted until then.</p>
+          </div>
+        </div>
+
+        <div class="deliver">
+          <div><span>Deliverables</span></div>
+          <div>Query code and counts on GitHub</div>
+          <div>Power BI dashboard</div>
+          <div>Signal assessment with limitations</div>
+        </div>
+      </article>
+
+      <div class="next">
+        <div>
+          <h4>Mock case processing sample</h4>
+          <p>A fully fictional individual case safety report (ICSR) worked end to end: narrative, MedDRA coding, seriousness, expectedness against a public label, and causality.</p>
+        </div>
+        <div class="tag">Next</div>
+      </div>
+
+    </div>
   </div>
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
-  <ul class="roles">
-    <li>
-      <span class="role-title">Physician Assistant, Inpatient Rehabilitation</span>
-      <span class="role-org">Carolina Rehabilitation and Surgical Associates | Current</span>
-      <span class="role-what">Spinal cord injury, transplant and cancer debility, orthopedic and post-stroke patients.</span>
-    </li>
-    <li>
-      <span class="role-title">Site Clinical Lead</span>
-      <span class="role-org">Rose Research Center</span>
-      <span class="role-what">Medical and safety oversight across multiple studies. AE/SAE review, MedDRA and WHODrug coding, and a Power BI dashboard for adverse event tracking across active studies.</span>
-    </li>
-    <li>
-      <span class="role-title">Physician Assistant, Outpatient Cardiology</span>
-      <span class="role-org">Duke University Health System</span>
-    </li>
-    <li>
-      <span class="role-title">Sub-Investigator, Pulmonary Vascular Medicine</span>
-      <span class="role-org">Brigham and Women's Hospital</span>
-      <span class="role-what">Clinical trial work including study drug administration and AE/SAE documentation.</span>
-    </li>
-  </ul>
+  <div class="sec-head">
+    <div class="sec-no">02 / EXPERIENCE</div>
+    <h2>Where the safety judgment comes from</h2>
+  </div>
+
+  <div class="body">
+    <div class="side">Most relevant to<br>safety work first</div>
+    <div class="main">
+
+      <div class="rec">
+        <div>
+          <h3>Site Clinical Lead</h3>
+          <div class="org">Rose Research Center</div>
+          <ul>
+            <li>Medical and safety oversight across multiple sponsor studies</li>
+            <li>AE/SAE review against protocol criteria, with reporting timelines in view</li>
+            <li>MedDRA coding of events and WHODrug coding of concomitant medications</li>
+            <li>Built a Power BI dashboard for adverse event tracking across active studies</li>
+          </ul>
+        </div>
+        <div class="rel"><b>Safety relevance</b>Direct site-level AE/SAE review and coding</div>
+      </div>
+
+      <div class="rec">
+        <div>
+          <h3>Sub-Investigator, Pulmonary Vascular Medicine</h3>
+          <div class="org">Brigham and Women's Hospital</div>
+          <ul>
+            <li>Clinical trial work including study drug administration</li>
+            <li>Documented AEs and SAEs for trial participants</li>
+          </ul>
+        </div>
+        <div class="rel"><b>Safety relevance</b>Trial conduct and AE documentation at the source</div>
+      </div>
+
+      <div class="rec">
+        <div>
+          <h3>Physician Assistant, Inpatient Rehabilitation<span class="now">Current</span></h3>
+          <div class="org">Carolina Rehabilitation and Surgical Associates</div>
+          <ul>
+            <li>Spinal cord injury, transplant and cancer debility, orthopedic surgery and post-stroke patients</li>
+            <li>Monitors immunosuppression levels with the transplant team</li>
+          </ul>
+        </div>
+        <div class="rel"><b>Safety relevance</b>Medically complex patients across several specialties</div>
+      </div>
+
+      <div class="rec">
+        <div>
+          <h3>Physician Assistant, Outpatient Cardiology</h3>
+          <div class="org">Duke University Health System</div>
+        </div>
+        <div class="rel"><b>Safety relevance</b>Cardiovascular and anticoagulation context for bleeding signals</div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
 <section id="skills">
-  <h2>Skills</h2>
-  <ul class="skills">
-    <li>Adverse event and SAE assessment</li>
-    <li>MedDRA coding</li>
-    <li>WHODrug coding</li>
-    <li>ICH-GCP</li>
-    <li>Medrio EDC</li>
-    <li>Power BI dashboards</li>
-    <li>Cardiology and anticoagulation</li>
-    <li>Spinal cord injury medicine</li>
-  </ul>
+  <div class="sec-head">
+    <div class="sec-no">03 / SKILLS</div>
+    <h2>Organized the way MedDRA organizes events</h2>
+    <p>Broad group, then the specific terms underneath it.</p>
+  </div>
+
+  <div class="tree">
+    <div class="node">
+      <div class="lvl">Group</div>
+      <h3>Safety assessment</h3>
+      <ul>
+        <li>AE versus SAE determination</li>
+        <li>Seriousness criteria</li>
+        <li>Reporting timelines</li>
+        <li>ICH-GCP</li>
+      </ul>
+    </div>
+    <div class="node">
+      <div class="lvl">Group</div>
+      <h3>Coding</h3>
+      <ul>
+        <li>MedDRA<small>events</small></li>
+        <li>WHODrug<small>con meds</small></li>
+      </ul>
+    </div>
+    <div class="node">
+      <div class="lvl">Group</div>
+      <h3>Clinical domains</h3>
+      <ul>
+        <li>Cardiology and anticoagulation</li>
+        <li>Pulmonary vascular disease</li>
+        <li>Spinal cord injury</li>
+        <li>Transplant and cancer debility</li>
+        <li>Stroke rehabilitation</li>
+      </ul>
+    </div>
+    <div class="node">
+      <div class="lvl">Group</div>
+      <h3>Data and systems</h3>
+      <ul>
+        <li>Medrio<small>EDC</small></li>
+        <li>Power BI</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="gaps">
+  <div class="sec-head">
+    <div class="sec-no">04 / GAPS</div>
+    <h2>Known gaps, and how I'm closing them</h2>
+    <p>Every safety assessment has a limitations section. So does this one.</p>
+  </div>
+
+  <table class="gaps">
+    <thead><tr><th>Gap</th><th>What I'm doing about it</th></tr></thead>
+    <tbody>
+      <tr><td>No hands-on safety database (Argus, Veeva Vault Safety)</td><td>Working a full fictional ICSR by hand, field by field, to learn the case structure a database enforces.</td></tr>
+      <tr><td>No post-marketing signal work</td><td>Running a FAERS disproportionality analysis on public data, with the method and limitations written up.</td></tr>
+      <tr><td>No aggregate report authoring (DSUR, PBRER)</td><td>Not claimed. A mock signal summary section may follow once the FAERS analysis is published.</td></tr>
+    </tbody>
+  </table>
 </section>
 
 <section id="publications">
-  <h2>Publications</h2>
-  <ul class="roles">
-    <li>
-      <span class="role-title">Book chapter on anticoagulation</span>
-      <span class="role-org">Co-author, in a text on pulmonary embolism management</span>
-    </li>
-    <li>
-      <span class="role-title">Journal article on exhaled carbon monoxide</span>
-      <span class="role-org">Data analyst, analyzed the exhaled CO values</span>
-    </li>
+  <div class="sec-head">
+    <div class="sec-no">05 / PUBLICATIONS</div>
+    <h2>Publications</h2>
+  </div>
+  <ul class="pubs">
+    <li><span>Book chapter on anticoagulation, in a text on pulmonary embolism management</span><span class="role">Co-author</span></li>
+    <li><span>Journal article on exhaled carbon monoxide</span><span class="role">Data analyst</span></li>
   </ul>
 </section>
 
 <section id="contact">
-  <h2>Contact</h2>
-  <p>I'm looking for remote Drug Safety and Pharmacovigilance Associate or Specialist roles.</p>
-  <div class="contact-links">
+  <div class="sec-head">
+    <div class="sec-no">06 / CONTACT</div>
+    <h2>Looking for remote drug safety roles</h2>
+  </div>
+  <div class="contact">
     <a class="btn" href="https://github.com/karinacoder">GitHub</a>
     <!-- TODO: add once confirmed
     <a class="btn" href="LINKEDIN_URL">LinkedIn</a>
@@ -216,10 +444,14 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);font-size:13.5px;col
   </div>
 </section>
 
+</div>
 </main>
 
 <footer>
-  <div class="wrap">Karina Chen, PA-C. All case material on this site is public data or clearly labeled fiction; nothing here comes from real patients or studies.</div>
+  <div class="wrap">
+    <span>Karina Chen, PA-C</span>
+    <span>All case material here is public data or labeled fiction. No real patient or study data.</span>
+  </div>
 </footer>
 
 </body>
