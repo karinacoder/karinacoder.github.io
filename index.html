@@ -133,7 +133,8 @@ table.tbl{border-collapse:collapse;width:100%;font-size:14px}
 .gaps{border-collapse:collapse;width:100%}
 .gaps th{font-family:var(--f-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);font-weight:500;text-align:left;padding:0 16px 10px 0;border-bottom:1.5px solid var(--line)}
 .gaps td{padding:14px 16px 14px 0;border-bottom:1px solid var(--hair);vertical-align:top;font-size:15.5px;color:var(--ink-2)}
-.gaps td:first-child{font-weight:600;color:var(--ink);width:38%}
+.gaps td:first-child{font-weight:600;color:var(--ink);width:30%}
+.gaps td:nth-child(2){width:30%}
 
 .pubs{list-style:none}
 .pubs li{padding:12px 0;border-bottom:1px solid var(--hair);display:grid;grid-template-columns:1fr auto;gap:16px}
@@ -167,7 +168,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .strip .wrap > span{display:none}
   .summary{font-size:18px}
   .next{flex-direction:column;gap:6px}
-  .gaps td:first-child{width:auto}
+  .gaps td:first-child,.gaps td:nth-child(2){width:auto}
+  .gaps thead{display:none}
+  .gaps tr{display:block;border-bottom:1px solid var(--hair);padding:12px 0}
+  .gaps td{display:block;border:0;padding:2px 0}
   .pubs li{grid-template-columns:1fr;gap:2px}
 }
 </style>
@@ -180,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <nav>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#gaps">Gaps</a>
+      <a href="#building">Growth</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -401,19 +405,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="gaps">
+<section id="building">
   <div class="sec-head">
-    <div class="sec-no">04 / GAPS</div>
-    <h2>Known gaps, and how I'm closing them</h2>
-    <p>Every safety assessment has a limitations section. So does this one.</p>
+    <div class="sec-no">04 / BUILDING TOWARD</div>
+    <h2>From site safety to industry pharmacovigilance</h2>
+    <p>Industry PV relies on a few skills a clinical research site doesn't teach. Here is where I stand on each, and what I'm doing about it.</p>
   </div>
 
   <table class="gaps">
-    <thead><tr><th>Gap</th><th>What I'm doing about it</th></tr></thead>
+    <thead><tr><th>Industry skill</th><th>Where I am</th><th>How I'm building it</th></tr></thead>
     <tbody>
-      <tr><td>No hands-on safety database (Argus, Veeva Vault Safety)</td><td>Working a full fictional ICSR by hand, field by field, to learn the case structure a database enforces.</td></tr>
-      <tr><td>No post-marketing signal work</td><td>Running a FAERS disproportionality analysis on public data, with the method and limitations written up.</td></tr>
-      <tr><td>No aggregate report authoring (DSUR, PBRER)</td><td>Not claimed. A mock signal summary section may follow once the FAERS analysis is published.</td></tr>
+      <tr><td>Case processing in a safety database (Argus, Veeva Vault Safety)</td><td>Site-level AE/SAE review and coding; not yet in a safety database</td><td>Working a full fictional ICSR by hand, field by field, to learn the case structure a database enforces</td></tr>
+      <tr><td>Post-marketing signal detection</td><td>Clinical trial safety at the site level</td><td>Running a FAERS disproportionality analysis on public data, with the method and limitations written up</td></tr>
+      <tr><td>Aggregate reports (DSUR, PBRER)</td><td>Not yet authored</td><td>A mock signal summary section may follow once the FAERS analysis is published</td></tr>
     </tbody>
   </table>
 </section>
