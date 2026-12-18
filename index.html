@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karina Chen, PA-C | Clinical Safety and Pharmacovigilance</title>
+<meta name="description" content="Physician Assistant moving into drug safety and pharmacovigilance. Site-level AE/SAE review, MedDRA and WHODrug coding, and clinical depth in cardiology and spinal cord injury.">
+<link rel="canonical" href="https://karinacoder.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://karinacoder.github.io/">
+<meta property="og:title" content="Karina Chen, PA-C | Clinical Safety and Pharmacovigilance">
+<meta property="og:description" content="Physician Assistant moving into drug safety. AE/SAE review, MedDRA and WHODrug coding, cardiology and SCI clinical depth.">
+<meta name="author" content="Karina Chen">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E6B62'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='bold' fill='%23fff' text-anchor='middle'%3EKC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F4EF;
+  --card:#FFFFFF;
+  --ink:#16211F;
+  --ink-2:#34403D;
+  --dim:#56625F;
+  --rule:#DAD5CB;
+  --accent:#0E6B62;
+  --accent-soft:#E3F0EE;
+  --amber:#8A5507;
+  --amber-soft:#FBF2E2;
+  --measure:760px;
+  --f-display:'Fraunces',Georgia,serif;
+  --f-body:'Inter',system-ui,-apple-system,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 24px}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+.nav-name{font-family:var(--f-display);font-weight:600;font-size:18px;color:var(--ink);text-decoration:none}
+.nav-links{display:flex;gap:20px;font-size:14.5px}
+.nav-links a{color:var(--dim);text-decoration:none}
+.nav-links a:hover{color:var(--accent)}
+
+header{padding:72px 0 48px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h1{font-family:var(--f-display);font-weight:600;font-size:clamp(34px,6vw,48px);line-height:1.12;letter-spacing:-.01em;margin-bottom:18px}
+.lede{font-size:19px;color:var(--ink-2);max-width:640px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:13.5px;font-weight:500;background:var(--accent-soft);color:var(--accent);padding:5px 12px;border-radius:999px}
+
+section{padding:44px 0;border-top:1px solid var(--rule)}
+h2{font-family:var(--f-display);font-weight:600;font-size:27px;margin-bottom:18px}
+p+p{margin-top:14px}
+
+.cards{display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:24px 26px}
+.card h3{font-family:var(--f-display);font-weight:600;font-size:21px;line-height:1.3;margin-bottom:6px}
+.status{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:12px;background:var(--amber-soft);color:var(--amber)}
+.card dl{display:grid;grid-template-columns:96px 1fr;gap:8px 14px;margin-top:12px;font-size:15.5px}
+.card dt{font-weight:600;color:var(--dim)}
+.card dd{color:var(--ink-2)}
+
+.roles{list-style:none}
+.roles li{display:grid;grid-template-columns:1fr;gap:2px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.roles li:last-child{border-bottom:0}
+.role-title{font-weight:600}
+.role-org{color:var(--dim);font-size:15px}
+.role-what{color:var(--ink-2);font-size:15.5px;margin-top:4px}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px;list-style:none;font-size:15.5px}
+.skills li{padding-left:16px;position:relative}
+.skills li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+
+.contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-block;font-weight:500;font-size:15px;padding:9px 16px;border:1px solid var(--accent);border-radius:6px;text-decoration:none}
+.btn:hover{background:var(--accent);color:#fff}
+
+footer{padding:32px 0 48px;border-top:1px solid var(--rule);font-size:13.5px;color:var(--dim)}
+
+@media (max-width:560px){
+  .nav-links{gap:14px;font-size:13.5px}
+  .card dl{grid-template-columns:1fr;gap:2px}
+  .card dt{margin-top:8px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="nav-name" href="#top">Karina Chen</a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+<header>
+  <div class="eyebrow">Physician Assistant | Clinical Safety and Pharmacovigilance</div>
+  <h1>Clinical judgment, applied to drug safety.</h1>
+  <p class="lede">I'm a board-certified Physician Assistant moving into pharmacovigilance. At a clinical research site I reviewed adverse events, coded them in MedDRA and WHODrug, and built the dashboard the team used to track them. This site collects the public work I'm doing to build on that.</p>
+  <div class="chips">
+    <span class="chip">AE/SAE review</span>
+    <span class="chip">MedDRA</span>
+    <span class="chip">WHODrug</span>
+    <span class="chip">ICH-GCP</span>
+    <span class="chip">Power BI</span>
+    <span class="chip">Cardiology</span>
+    <span class="chip">Spinal cord injury</span>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>My safety work so far has been at the site level. At Rose Research Center, a research site contracted directly by pharmaceutical sponsors, I provided medical and safety oversight across multiple studies: reviewing adverse events, separating AEs from SAEs under each protocol's criteria with the reporting timelines in mind, and coding events in MedDRA and concomitant medications in WHODrug.</p>
+  <p>Before that I worked in outpatient cardiology at Duke and as a Sub-Investigator on pulmonary vascular trials at Brigham and Women's Hospital. Today I practice inpatient rehabilitation medicine, with a caseload that includes spinal cord injury, transplant and cancer debility, orthopedic surgery and stroke. That clinical range is what I bring to causality and seriousness assessment.</p>
+  <p>I haven't yet worked in a dedicated safety database or authored aggregate reports. The projects below are how I'm closing that gap in public.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="cards">
+
+    <article class="card">
+      <span class="status">In planning</span>
+      <h3>Bleeding signals for oral anticoagulants in FAERS</h3>
+      <p>Do apixaban, rivaroxaban and warfarin show different disproportionality patterns for bleeding events in the FDA Adverse Event Reporting System?</p>
+      <dl>
+        <dt>Data</dt><dd>Public FAERS reports through the openFDA drug adverse event API</dd>
+        <dt>Method</dt><dd>Proportional reporting ratio (PRR) and reporting odds ratio (ROR) with 95% confidence intervals for selected MedDRA Preferred Terms, against a stated signal threshold</dd>
+        <dt>Output</dt><dd>Code and counts on GitHub, a Power BI dashboard, and a written signal assessment with limitations</dd>
+      </dl>
+    </article>
+
+    <article class="card">
+      <span class="status">Up next</span>
+      <h3>Mock case processing sample</h3>
+      <p>A fully fictional individual case safety report (ICSR) worked end to end: narrative, MedDRA coding, seriousness and expectedness against a public label, and causality assessment. Clearly labeled as a training case.</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <ul class="roles">
+    <li>
+      <span class="role-title">Physician Assistant, Inpatient Rehabilitation</span>
+      <span class="role-org">Carolina Rehabilitation and Surgical Associates | Current</span>
+      <span class="role-what">Spinal cord injury, transplant and cancer debility, orthopedic and post-stroke patients.</span>
+    </li>
+    <li>
+      <span class="role-title">Site Clinical Lead</span>
+      <span class="role-org">Rose Research Center</span>
+      <span class="role-what">Medical and safety oversight across multiple studies. AE/SAE review, MedDRA and WHODrug coding, and a Power BI dashboard for adverse event tracking across active studies.</span>
+    </li>
+    <li>
+      <span class="role-title">Physician Assistant, Outpatient Cardiology</span>
+      <span class="role-org">Duke University Health System</span>
+    </li>
+    <li>
+      <span class="role-title">Sub-Investigator, Pulmonary Vascular Medicine</span>
+      <span class="role-org">Brigham and Women's Hospital</span>
+      <span class="role-what">Clinical trial work including study drug administration and AE/SAE documentation.</span>
+    </li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li>Adverse event and SAE assessment</li>
+    <li>MedDRA coding</li>
+    <li>WHODrug coding</li>
+    <li>ICH-GCP</li>
+    <li>Medrio EDC</li>
+    <li>Power BI dashboards</li>
+    <li>Cardiology and anticoagulation</li>
+    <li>Spinal cord injury medicine</li>
+  </ul>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <ul class="roles">
+    <li>
+      <span class="role-title">Book chapter on anticoagulation</span>
+      <span class="role-org">Co-author, in a text on pulmonary embolism management</span>
+    </li>
+    <li>
+      <span class="role-title">Journal article on exhaled carbon monoxide</span>
+      <span class="role-org">Data analyst, analyzed the exhaled CO values</span>
+    </li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I'm looking for remote Drug Safety and Pharmacovigilance Associate or Specialist roles.</p>
+  <div class="contact-links">
+    <a class="btn" href="https://github.com/karinacoder">GitHub</a>
+    <!-- TODO: add once confirmed
+    <a class="btn" href="LINKEDIN_URL">LinkedIn</a>
+    <a class="btn" href="resume.pdf">Resume (PDF)</a>
+    <a class="btn" href="mailto:EMAIL">Email</a>
+    -->
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">Karina Chen, PA-C. All case material on this site is public data or clearly labeled fiction; nothing here comes from real patients or studies.</div>
+</footer>
+
+</body>
+</html>
